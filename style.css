@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ 
+    
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+        background-image:url(backgr.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.mainContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin:0 auto; 
+   
+    height: 80vh;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+ 
+h1{
+    font-size: 50px;
+    color: #4A90E2;
+    margin-bottom: 20px;
+    padding: 10px;
+    box-shadow: 2px 2px 4px rgba(36, 23, 121, 0.3);
+    border-radius: 20px;
+}
+.items{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 80px;
+}
+.dtext{
+    font-size: 35px;
+    color:#357ABD;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 2.5rem;
+    
+    padding: 10px;
+     box-shadow: inset 0 2px 10px rgba(7, 14, 214, 0.5);
+     font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+
+}
+form{
+    display: block;
+    text-align:left;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    font-family:monospace;
+    padding: 50px;
+    border-radius: 5000px;
+    box-shadow: inset 2px 2px 24px rgba(248, 231, 4, 0.947);
+
+}
+form:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+}
+#checkDestiny{
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#checkDestiny:hover{
+    background-color: #357ABD;
+}
+#prompte{
+    display: none;
+    font-size: 20px;
+    color: #4A90E2;
+    background-color: rgba(229, 234, 240, 0.8);
+    border: 1px solid #4A90E2;
+    margin-top: 20px;
+    padding: 10px;
+    box-shadow: 2px 2px 4px rgba(36, 23, 121, 0.3);
+    border-radius: 20px;
+    cursor: pointer;
+}
+#prompte:hover{
+    background-color: rgba(229, 234, 240, 1);
+}

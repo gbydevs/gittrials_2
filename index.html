@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESTINY CHECKER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mainContainer">
+        <h1>DESTINY CHECKER</h1>
+        <div class="items">
+        <div class="dtext">
+            Wanna know your destiny?  <br>Fill in the form  and find out <br> what awaits you in the future! 
+        </div>
+        <div class="fillin">
+            <form action="">
+                <label for="name">Name:</label> <br>
+                <input type="text" id="Name" name="name">
+                <br>
+                <label for="gender" >Gender:</label><br>
+                <select id="gender" name="gender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <br>
+                <label for="birthdate">Birthdate:</label><br>
+                <input type="date" id="birthdate" name="birthdate">
+                
+                
+            </form>
+        </div>
+       </div> 
+       <input onclick=newWindow() id="checkDestiny" type="submit" value="Check My Destiny">
+        <p id="prompte"> </p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
